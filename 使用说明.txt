@@ -1,0 +1,14 @@
+GitHub网页上传分卷包
+
+版本：1.2.0，windows-x64
+
+上传者：在GitHub仓库中创建对应系统文件夹，将本目录内全部4个part文件、合并脚本、parts.json和本说明一起上传。每个分片最多20MiB，小于网页25MiB限制。不要把本文件夹重新压缩成一个大ZIP上传。
+
+下载者：下载本文件夹所有文件到同一目录，然后双击 merge.cmd。合并成功后解压新生成的ZIP，双击解压后目录内的 start.cmd。Windows 10/11 64位，无需另装Node.js、FFmpeg或ZIP模块。
+
+不要单独解压part文件，不要修改文件名；缺少或损坏任一片会停止合并。脚本先验证各片，再按明确编号顺序合并，并核对完整ZIP的SHA256；已有同名ZIP时拒绝覆盖。
+合并会保留原分片，至少需另有76MiB空间生成ZIP，以及解压程序所需空间。
+
+程序内容与原修复包完全一致，未移除任何依赖。Windows程序及Windows合并脚本尚未真机验收，Mac程序已完成导出回归。
+
+GitHub规则：https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
