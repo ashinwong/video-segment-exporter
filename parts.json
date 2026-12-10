@@ -1,0 +1,30 @@
+{
+  "platform": "windows-x64",
+  "version": "1.2.0",
+  "archive": "video-segment-exporter-v1.2.0-windows-x64.zip",
+  "bytes": 79484333,
+  "sha256": "f179906ed773e8c753974327e1a4fc90a862ff363f53681e506b1da303bd048d",
+  "chunkBytes": 20971520,
+  "parts": [
+    {
+      "name": "video-segment-exporter-v1.2.0-windows-x64.zip.part001",
+      "bytes": 20971520,
+      "sha256": "2df7db6befa5a7c28792cc6473058610d684245792d8720e76ff8fc45eea789c"
+    },
+    {
+      "name": "video-segment-exporter-v1.2.0-windows-x64.zip.part002",
+      "bytes": 20971520,
+      "sha256": "6a0db195946209919996204b4a89e416ea88cb57a034dd4b4af78356f45f24ee"
+    },
+    {
+      "name": "video-segment-exporter-v1.2.0-windows-x64.zip.part003",
+      "bytes": 20971520,
+      "sha256": "ec670ab1a359ed069c576821d64f4656b078d225542964d9e2c890b556520b98"
+    },
+    {
+      "name": "video-segment-exporter-v1.2.0-windows-x64.zip.part004",
+      "bytes": 16569773,
+      "sha256": "3505470a93f474af04cde164462d56386a16ada8018f7188565986409ec3166b"
+    }
+  ]
+}
