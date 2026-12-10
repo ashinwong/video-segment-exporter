@@ -15,3 +15,6 @@
 
 完整图文版请打开：
 USER_GUIDE_ILLUSTRATED.html
+
+20261210
+点击 Code → Download ZIP，下载后解压，进入 Windows-64bit 文件夹，双击 merge.cmd。合并完成后，解压新生成的 ZIP，再双击里面的 start.cmd 启动工具。
